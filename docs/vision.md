@@ -10,7 +10,7 @@ Open-Multilanguage es una aplicación web local que te permitirá estudiar idiom
 
 ## ¿Para quién es la aplicación?
 
-Para estudiantes, desempleados y profesionales que busque mejorar su nivel de inglés, francés, alemán o portugués de forma autónoma y no tenga acceso a recursos pagos de educación en los idiomas más solicitados en el mundo profesional y academico, es decir, si quieres acender en tu empresa, conseguir un trabajo o acceder a una beca en el extranjero.
+Para estudiantes, desempleados y profesionales que busquen mejorar su nivel de inglés, francés, alemán o portugués de forma autónoma y no tengan acceso a recursos pagos de educación en los idiomas más solicitados en el mundo profesional y académico; es decir, si quieres ascender en tu empresa, conseguir un trabajo o acceder a una beca en el extranjero.
 
 La herramienta tendrá una opción para profesores que quieran monitorizar el avance de sus alumnos.
 
