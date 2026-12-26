@@ -11,7 +11,10 @@ Decisiones tomadas:
 
 - **Rol objetivo:** datos y backend en Python.
 - **Proyectos:** Open Multilanguage **absorbe** la tarea de Notion "Proyecto de datos: análisis de mis lecciones de inglés". Esa tarea pasa a ser la Fase 1 y su "tutor con la API de Claude" pasa a ser la Fase 4.
-- **Proveedor de IA:** sin decidir. Queda detrás de una interfaz y se decide en la Fase 4 con un ADR.
+- **IA (2026-12-25):** solo modelos locales; ningún dato se envía a empresas de IA. Queda detrás de una interfaz. El modelo y la herramienta para ejecutarlo se deciden en la Fase 4 con un ADR.
+- **Alcance (2026-12-25):** inglés, francés, alemán y portugués. No enseña idiomas con alfabeto no latino, no desarrolla la expresión oral y no certifica el nivel. Detalle en `docs/vision.md`.
+- **Demo (2026-12-25):** habrá una demo pública para el portafolio, con datos falsos y tutor simulado. Se hace en la Fase 6.
+- **Pendiente:** cómo accede el profesor a los datos del alumno si la app corre en local. Se decide a más tardar en la Fase 5.
 - **Método:** mixto. Ver "Reglas de trabajo".
 
 **La idea central:** los datos de tus propias lecciones (errores, vocabulario, sesiones) son la base de la app. El tutor es "personalizado" porque usa ese historial. Así, el análisis de datos y el backend forman un solo proyecto coherente que se puede contar bien en una entrevista.
@@ -25,6 +28,7 @@ Decisiones tomadas:
 | Endpoints de la API y sus tests | Plantillas de README, de issues y de PR |
 | Análisis con pandas y conclusiones | Plantillas de HTML/CSS |
 | Prompts del tutor y decisiones de diseño (ADR) | Datos de ejemplo falsos o anonimizados |
+| Contenido de `docs/vision.md` | Correcciones de estilo de tus documentos, sin cambiar el contenido |
 
 - Cada tarea es un **issue de GitHub** con una etiqueta `tú` o `asistido`.
 - Antes de pedir ayuda, intentas al menos 20–30 minutos con la documentación oficial.
@@ -38,7 +42,7 @@ Decisiones tomadas:
 - **Análisis:** pandas, Jupyter y un dashboard en Looker Studio o Power BI. Más adelante, una página de estadísticas dentro de la app.
 - **Backend:** FastAPI y Pydantic.
 - **Frontend:** mínimo, con Jinja2 y HTMX. Así no hace falta aprender un framework de JavaScript y el foco se queda en Python.
-- **IA:** una interfaz `TutorProvider` con un `FakeProvider` para los tests. El proveedor real se decide en la Fase 4 (opciones: Ollama local, BYOK con Claude u otros).
+- **IA:** una interfaz `TutorProvider` con un `FakeProvider` para los tests. El proveedor real será un modelo local; cuál y con qué herramienta (por ejemplo, Ollama) se decide en la Fase 4.
 - **Licencia:** AGPL-3.0. Es libre y evita que alguien ofrezca la app como servicio cerrado. Si prefieres algo más simple, MIT. Se decide en la Fase 0.
 - El README principal va en inglés y hay un `README.es.md`.
 
@@ -88,15 +92,15 @@ FastAPI con CRUD de lecciones, errores y vocabulario, más un endpoint de "repas
 *Para el CV:* APIs REST, PostgreSQL, Docker.
 
 **Fase 4: Tutor de IA**
-ADR sobre el proveedor (local, BYOK o ambos) e implementación del `TutorProvider`. El tutor recibe tu perfil de errores y los repasos pendientes como contexto. Reglas de IA responsable: los datos se quedan en local por defecto, se muestra el costo de forma transparente y el tutor corrige y explica en lugar de hacer la tarea.
+ADR sobre el modelo local y la herramienta para ejecutarlo, incluidos los requisitos mínimos de hardware, e implementación del `TutorProvider`. El tutor recibe tu perfil de errores y los repasos pendientes como contexto. Reglas de IA responsable: los datos se quedan siempre en local, se informa con transparencia qué computadora hace falta y el tutor corrige y explica en lugar de hacer la tarea.
 *Para el CV:* integración con LLMs, diseño de prompts y evaluación.
 
 **Fase 5: Modo profesor**
-Grupos y alumnos. El profesor ve el progreso y los errores comunes del grupo reutilizando las consultas de la Fase 1, y puede exportar.
+Decidir cómo accede el profesor a los datos del alumno. Grupos y alumnos. El profesor ve el progreso y los errores comunes del grupo reutilizando las consultas de la Fase 1, y puede exportar.
 *Para el CV:* autenticación, roles, analítica aplicada.
 
 **Fase 6: Publicación**
-Demo desplegada, `CONTRIBUTING.md`, capturas en el README, una publicación o artículo contando el proyecto y la honestidad sobre sus límites (es un piloto con un solo alumno, como ya anotaste en Notion).
+Demo pública para el portafolio, con datos falsos y el tutor simulado (`FakeProvider`): no usa IA real ni expone datos de nadie, y lo avisa en pantalla. La app completa se instala y corre en local. Además, `CONTRIBUTING.md`, capturas en el README, una publicación o artículo contando el proyecto y la honestidad sobre sus límites (es un piloto con un solo alumno, como ya anotaste en Notion).
 
 ## Primeros pasos concretos (después de aprobar)
 
