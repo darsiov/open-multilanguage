@@ -100,7 +100,9 @@ Decidir cómo accede el profesor a los datos del alumno. Grupos y alumnos. El pr
 *Para el CV:* autenticación, roles, analítica aplicada.
 
 **Fase 6: Publicación**
-Demo pública para el portafolio, con datos falsos y el tutor simulado (`FakeProvider`): no usa IA real ni expone datos de nadie, y lo avisa en pantalla. La app completa se instala y corre en local. Además, `CONTRIBUTING.md`, capturas en el README, una publicación o artículo contando el proyecto y la honestidad sobre sus límites (es un piloto con un solo alumno, como ya anotaste en Notion).
+Demo pública para el portafolio, con datos falsos y el tutor simulado (`FakeProvider`): no usa IA real ni expone datos de nadie, y lo avisa en pantalla. La app completa se instala y corre en local.
+Facilitar la instalación para que pueda hacerla alguien que no sabe usar la terminal, porque la idea también es democratizar el aprendizaje de idiomas con alfabeto latino. Cómo hacerlo se decide en esta fase.
+Además, `CONTRIBUTING.md`, capturas en el README, una publicación o artículo contando el proyecto y la honestidad sobre sus límites (es un piloto con un solo alumno, como ya anotaste en Notion).
 
 ## Primeros pasos concretos (después de aprobar)
 
