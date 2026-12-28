@@ -2,7 +2,9 @@
 
 ## Contexto
 
-La carpeta `/home/darsiov/Open Multilanguage` está vacía y todavía no es un repositorio git. El proyecto tiene dos objetivos, en este orden:
+Estado al 20-12-2026: el repositorio está en GitHub (`darsiov/open-multilanguage`, rama `main`) con un README provisional y este plan. La Fase 0 está en curso: todavía faltan la visión, la licencia, el learning log y la configuración de Python y del CI.
+
+El proyecto tiene dos objetivos, en este orden:
 
 1. **Carrera (prioridad):** construir un portafolio que sirva para puestos junior de **datos y de backend en Python**, dependiendo cada vez menos de Claude.
 2. **Producto:** una app gratuita y de código abierto para aprender idiomas por cuenta propia, con un tutor de IA personalizado y un modo para profesores.
