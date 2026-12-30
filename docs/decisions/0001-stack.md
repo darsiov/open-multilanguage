@@ -1,35 +1,29 @@
-# Herramientas necesarias para la realización del proyecto.
+# ADR 0001: Herramientas necesarias para la realización del proyecto
 
 ## Fecha y estado
 
-
+- **Fecha:** 30/12/2026
+- **Estado:** Aceptado
 
 ## Contexto
 
-El proyecto necesita una base de datos donde guardar los datos del usuario, una API para conectar lo que corra en local y lo que muestre la web, un lenguaje de programación predeterminado para el backend y demás herramientas que se irán probando a medida que se avance en el proyecto.
-
+El proyecto necesita una base de datos donde guardar los datos del usuario, una API para conectar lo que corre en local con lo que se muestra en la web, un lenguaje de programación principal para el backend y otras herramientas que se irán probando a medida que avance el proyecto.
 
 ## Decisión
 
-Se implementarán las siguientes herramientas al proyecto:
+Se usarán las siguientes herramientas en el proyecto. Fueron elegidas por recomendación, y su utilidad se validará en las distintas fases del proyecto.
 
-### Herramientas
-
-Las herramientas fueron elegidas por recomendación, se validará su utilidad en las distintas fases del proyecto.
-
- - Python 3.12: El lenguaje de programación que mejor domino y tiene más librerias de visualización de datos. 
- - uv: Un paquete de Python y manejador de proyectos extremadamente rápido.
- - ruff: Es un formateador de código, lint e isort a la vez, es decir, te ayuda a corregir errores, borrar variables o librerias no usadas además de ordenarlas alfabeticamente.
- - pytest: Para escribir y ejecutar pruebas.
- - SQLite y PostgreSQL: La base de datos relacional de codigo abierto y gratuito, útil para tener una base de datos local y luego en un servidor. Mis datos no cambian de formato, sin embargo necesito cruzarlos para hacer un análisis correspondiente, errores frecuentes, valoración promedio, ejercicios realizados en totalidad, etc. 
- - FastAPI: Para crear la API que conecta lo que corra en local y lo que muestre la web.
+- **Python 3.12:** es el lenguaje de programación que mejor domino y el que tiene más librerías de visualización de datos.
+- **uv:** un gestor de paquetes y de proyectos de Python extremadamente rápido.
+- **ruff:** formateador de código, *linter* y ordenador de importaciones (como isort) a la vez. Es decir, ayuda a corregir errores, a borrar variables o librerías no usadas y a ordenar las importaciones alfabéticamente.
+- **pytest:** para escribir y ejecutar pruebas.
+- **SQLite y PostgreSQL:** bases de datos relacionales, de código abierto y gratuitas. SQLite sirve para tener la base de datos en local al principio; PostgreSQL, para llevarla después a un servidor. Los datos no cambian de formato, pero necesito cruzarlos para hacer los análisis correspondientes: errores frecuentes, valoración promedio, ejercicios realizados en total, etc.
+- **FastAPI:** para crear la API que conecta lo que corre en local con lo que se muestra en la web.
 
 ## Consecuencias y posibles alternativas
 
-- Python 3.12: Se pierde la velocidad y eficiencia de lenguajes como C++.
-- uv: Un tercero tiene que instalar uv localmente si quiere probar el proyecto, la alternativa más usual es pip, que es mucho más lenta.
-- ruff: se ahorra instalar 3 herramientas como Black+Flake8+isort.
-- pytest: Probablemente tendré que aprender Plugins.
-- SQLite: No se podría implementar la herramienta de los profesores, una buena alternativa es PostgreSQL, una base de datos más robusta, por último, no se uso MongoDB u otras bases de datos no relacionales ya que los datos a recopilar en esta aplicación no cambian de formato frecuentemente y más aún, se necesita cruzar información.
-
-
+- **Python 3.12:** se pierde la velocidad y la eficiencia de lenguajes como C++.
+- **uv:** quien quiera probar el proyecto tiene que instalar uv en su equipo. La alternativa más habitual es pip, que es mucho más lento.
+- **ruff:** evita instalar tres herramientas por separado (Black, Flake8 e isort).
+- **pytest:** probablemente tendré que aprender a usar *plugins*.
+- **SQLite:** no permite implementar el modo profesor; por eso, más adelante se pasará a PostgreSQL, una base de datos más robusta. No se usó MongoDB ni otras bases de datos no relacionales porque los datos que recopila la aplicación no cambian de formato con frecuencia y, además, hay que cruzar información.
